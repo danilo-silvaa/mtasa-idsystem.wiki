@@ -61,6 +61,3 @@ string getAccountNameById(int id)
 | **id** 	 | O ID do jogador para o qual deseja-se obter o nome da conta.                                                |
 
 **Retorna:** Retorna o nome da conta se o ID for válido e a conta existir; caso contrário, retorna nil.
-
-
-Sistema de ID para mtasa
