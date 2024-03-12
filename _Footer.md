@@ -1,0 +1,1 @@
+[Shared functions](https://github.com/danilo-silvaa/mtasa-idsystem/wiki/_new?wiki%5Bname%5D=_Footer)
